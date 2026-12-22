@@ -38,3 +38,7 @@
 - GPS requiere https: `@vitejs/plugin-basic-ssl`, `vite --host --mode https`, puerto aparte.
 - PWA = instalable rápido, sin tiendas, sin GPS en segundo plano. Capacitor = tiendas + segundo plano, mismo código.
 - Pantallas en coche: objetivos ≥44 px, acciones principales 56–112 px, poca lectura.
+
+## Datos que dependen de un filtro o una fecha
+- Guardar **a qué filtro corresponden** los datos en pantalla. Si la consulta nueva falla o sigue en camino, no dejar continuar con los anteriores: comparar lo elegido con lo ya revisado, no solo mirar `cargando`.
+- Si el servidor rechaza al confirmar porque algo cambió, refrescar los datos y conservar lo que la persona ya escribió.

@@ -38,6 +38,12 @@
 - [ ] Decidir pronto PWA vs. nativa si se necesita GPS en segundo plano.
 - [ ] Privacidad de ubicación (zonas privadas, quién te ve) antes de abrir a desconocidos.
 
+## Ramas y despliegue
+- [ ] Saber qué rama despliega el servidor (suele ser `main`): ahí solo va lo que puede salir hoy.
+- [ ] Lo que no está listo se queda en su propia rama, aunque ya funcione. Pasarlo a la de despliegue es decisión del usuario.
+- [ ] Un arreglo urgente hecho en la rama sin terminar no llega al servidor: preguntar si se pasa aparte.
+- [ ] Si algo sin terminar tiene que convivir en `main`, apagarlo en producción también en el servidor, no solo esconder el botón.
+
 ## Antes de desplegar
 - [ ] Build de producción + servidor de producción en otro puerto; barrido de pantallas por cada rol.
 - [ ] Variables obligatorias validadas al arrancar (el proceso termina si faltan).

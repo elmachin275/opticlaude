@@ -18,3 +18,5 @@
 | Poner controles de juego en un modo que prometía datos reales | Si promete real, nada de controles falsos |
 | "En todos lados" y arreglar solo el ejemplo | Inventario completo con grep |
 | Publicar en un repo público información personal y de proyectos privados | Separar capas: lo genérico al repo, lo personal al perfil local; grep de nombres antes de publicar |
+| Esconder un dato sensible en una pantalla y dejarlo salir por otra (PDF, chat, API de archivos, enlaces) | Listar todas las salidas del dato antes de dar por hecho el permiso |
+| Leer la página antes de que terminara de cargar y reportar que faltaban datos | Esperar al contenido; repetir con espera antes de llamarlo error |

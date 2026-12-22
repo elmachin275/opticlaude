@@ -47,6 +47,7 @@ Plantilla general: *voraz para arrancar → búsqueda local para pulir → exact
 ## 8. Geocodificación
 - Al guardar el registro (automático) + botón "Ubicar todos" (manual).
 - Nominatim desde el servidor, 1 petición/seg, solo con acción del usuario. Variantes de dirección + validar misma calle.
+- **No fijar la ciudad en la búsqueda**: tomarla de la dirección y usar la de siempre solo si no dice ninguna; hay calles con el mismo nombre en ciudades vecinas. Reconocerla solo como parte aparte ("…, Centro, Ciudad"), no dentro del nombre de una calle o colonia.
 
 ## 9. Imagen de perfil ligera
 - `canvas`: recortar a cuadrado, 160 px JPEG → data URL ~10 KB; no mandarla en cada mensaje del socket.

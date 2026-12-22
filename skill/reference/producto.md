@@ -17,3 +17,7 @@
 15. **Identidad visible en todas partes**: si un dato distingue (nivel de cliente), mostrarlo con el mismo componente en todas las pantallas.
 16. **Pensar en el producto final**: si es móvil, PWA primero; nativa (Capacitor) si hace falta tienda o GPS en segundo plano.
 17. **Personalidad visual**: ofrecer paletas con carácter, no neutras por defecto; preguntar gustos y guardarlos en el perfil.
+18. **Lo que no le toca a un rol no se muestra, ni bloqueado.** Filtrar en la consulta del servidor, no en la pantalla.
+19. **Acción sin vuelta atrás para quien la hace → confirmar**, con lo que se le puede olvidar (cobro pendiente, fecha distinta), y que un administrador pueda revertirla con motivo.
+20. **Roles por área**: partir de la tarea de la persona y quitar el resto; entregarlos prehechos y editables.
+21. **Lo que cambia el precio no va puesto de antemano** (zona, tarifa, extra), y menos aún la opción de costo cero: quien no la vea se lleva un precio que no es el suyo. Empezar en "Elige…", mostrar "Total, sin X" mientras falta y validarlo también en el servidor.

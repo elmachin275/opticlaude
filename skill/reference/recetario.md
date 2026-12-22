@@ -25,8 +25,12 @@ Formato: **Síntoma** · causa · arreglo.
 - **`npm install prisma@latest` instala una RC** · "latest" apuntaba a 8 RC · fijar versión exacta.
 - **`npm audit fix` propone bajar Prisma a 6** · la vulnerabilidad está en el CLI (solo al migrar) · no aplicar; esperar parche y documentarlo.
 - **El proceso de producción no arranca** · falta una variable obligatoria (DATABASE_URL, SESSION_SECRET ≥32 caracteres, carpetas de archivos) validada en `instrumentation.ts` · leer el motivo en el log y completar `.env` (lo escribe el usuario).
+- **`npm ci` falla en CI con "Cannot resolve environment variable: DATABASE_URL"** · `postinstall` corre `prisma generate`, que carga `prisma.config.ts` con `env("DATABASE_URL")` · definir la variable en el job antes de `npm ci`; para generar basta una URL ficticia, no se conecta. (Prisma 7)
+- **`tsc --noEmit` falla en una copia limpia con "Cannot find name 'PageProps'" o `RouteContext`** · esos tipos los genera Next y no van en git; en la compu existen por `next dev` · correr `npx next typegen` antes del typecheck. (Next 16)
 
 ## UI / React
+- **Un campo numérico no deja borrar el 0 / cambia con la rueda del mouse** · `type="number"` controlado con un número · texto con `inputMode="numeric"`, guardar el texto mientras se escribe y validar al salir.
+- **La lista de archivos llega vacía al procesarla** · se limpió el `input` (`value = ""`) antes de copiar `files` · `[...e.target.files]` primero.
 - **Diálogo sin botón Guardar visible en laptops** · diálogo más alto que la pantalla · `max-h-[calc(100dvh-2rem)] overflow-y-auto` en el contenido del diálogo.
 - **Formulario en diálogo conserva el error/valores al reabrir** · el estado vive mientras el componente existe · componente interno con `key` que cambia al abrir.
 - **Lista de un diálogo sigue haciendo scroll raro (Radix)** · inputs ocultos con `position:absolute` · `relative` en el contenedor de la lista.
