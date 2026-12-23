@@ -47,6 +47,7 @@ Tiene dos capas:
 | Backend: seguridad, sesiones, ORM, tiempo real, despliegue | `reference/backend.md` |
 | Frontend: diseño, paletas, animación, mapas, rendimiento, PWA | `reference/frontend.md` |
 | Pruebas: datos de prueba, navegador automatizado, build de producción | `reference/pruebas.md` |
+| Juegos: pixel art, niveles al azar, bots de prueba, Godot | `reference/juegos.md` |
 | Optimización, asignación, rutas, GPS, densidad adaptativa | `reference/algoritmos.md` |
 | Versiones de frameworks con trampas | `reference/stack.md` |
 | Gastar menos tokens | `reference/tokens.md` |

@@ -31,6 +31,7 @@ skill/
     algoritmos.md       asignación voraz + búsqueda local, grafo de calles, GPS, densidad adaptativa…
     backend.md          seguridad en 15 puntos, sesiones, ORM, tiempo real, despliegue
     frontend.md         dirección visual, paletas, motion, rendimiento, mapas, PWA
+    juegos.md           pixel art, niveles al azar, varios personajes y bots de prueba (Godot 4)
     pruebas.md          datos de prueba marcados, navegador automatizado, build de producción
     stack.md            trampas de versiones (Next 16, Prisma 7, Vite 8…)
     tokens.md           cómo gastar menos tokens

@@ -19,4 +19,6 @@
 | "En todos lados" y arreglar solo el ejemplo | Inventario completo con grep |
 | Publicar en un repo público información personal y de proyectos privados | Separar capas: lo genérico al repo, lo personal al perfil local; grep de nombres antes de publicar |
 | Esconder un dato sensible en una pantalla y dejarlo salir por otra (PDF, chat, API de archivos, enlaces) | Listar todas las salidas del dato antes de dar por hecho el permiso |
+| Anunciar que el juego tenía un error cuando el que fallaba era el bot de pruebas | Antes de culpar al producto, comprobar la herramienta: repetir el caso a mano o con la prueba más simple posible |
+| Dar por hechas varias pruebas que en realidad no arrancaron | Revisar que la prueba dijo lo que debía decir; sin errores a la vista no es lo mismo que aprobada |
 | Leer la página antes de que terminara de cargar y reportar que faltaban datos | Esperar al contenido; repetir con espera antes de llamarlo error |

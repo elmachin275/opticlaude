@@ -48,6 +48,13 @@ Formato: **Síntoma** · causa · arreglo.
 - **Tiempos con resolución de 1 s** · se usaba la hora de llegada del mensaje · usar `timestamp` de cada lectura e interpolar el cruce entre dos lecturas → centésimas.
 - **Geocodificación falla con direcciones mexicanas** · formato irregular · probar variantes de la dirección y validar que coincida la calle; Nominatim máximo 1 petición/seg, desde el servidor.
 
+## Juegos (Godot 4)
+- **El bot salta a la mitad y no pasa huecos** · soltaba y apretaba la acción en el mismo cuadro: `is_action_just_released` también da cierto y corta el salto · soltar, esperar uno o dos cuadros de física y apretar.
+- **La prueba sin ventana se queda esperando o sin foto** · con `--headless` no se dibuja nada que capturar · correr con ventana (fuera de la vista, con `--audio-driver Dummy`) lo que toma capturas; sin ventana, solo la lógica.
+- **Un script de prueba nunca termina** · falló al arrancar (p. ej. faltó un argumento) y nadie llamó a `quit()` · ponerle siempre `timeout` y leer las primeras líneas de la salida, no solo las últimas.
+- **"N resources still in use at exit" al cerrar con `quit()`** · el proceso sale con cosas cargadas · es ruido de la prueba; buscar `SCRIPT ERROR` para los errores reales.
+- **GDScript no deduce el tipo con `:=`** · el valor viene de `$Nodo` o de algo sin tipo · escribir el tipo: `var x: float = ...`.
+
 ## Herramientas / entorno
 - **Claude in Chrome no conecta** · extensión sin vincular · usar Playwright o el navegador integrado; sugerir `/chrome`.
 - **El clasificador bloquea leer el archivo de contraseñas de prueba** · protección correcta · crear usuarios temporales con contraseña propia y borrarlos al final.

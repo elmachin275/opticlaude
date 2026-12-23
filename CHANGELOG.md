@@ -1,5 +1,9 @@
 # Cambios
 
+## 2026-12-23
+- Juegos: archivo nuevo con pixel art y texto nítido, varios personajes, niveles al azar, proyectiles y pruebas con jugador automático.
+- Recetario: cinco entradas de Godot 4. Errores: dos nuevos sobre pruebas que engañan.
+
 ## 2026-12-22
 - Backend: operaciones que no se deben duplicar (idempotencia y candado), cambios de estado y adjuntos, y cuándo usar cada plugin de seguridad.
 - Pruebas: operaciones al azar y simultáneas entre módulos que comparten inventario, y matriz de roles × pantallas.
